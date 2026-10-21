@@ -64,6 +64,38 @@ effect on the part with "smoke" in its name. So is the haze of dust the game dra
 under an engine, which would lie in the middle of ours. Both come back a moment after the engine stops,
 or when the mod is switched off.
 
+## The pad's water (since 0.3.0)
+
+Real launch pads pour water onto the deck and into the flame trench while the engines light and the rocket climbs away, to
+take up the sound and the heat (pad 39B at Kennedy some 1,700 cubic metres in half a minute for the SLS, more than the
+rocket's own exhaust by weight). The flame boils a good part of it away, and most of the great white cloud that rolls out
+round a launch is that steam, not the exhaust, whatever burns: a kerosene rocket that leaves a thin grey-brown haze in the
+open lifts off a pad in white billows. So while an engine's jet falls on a launch pad's deck or down its trench (the box
+over the grate that the game drives its own pad smoke from, and some twelve metres round it), its smoke is part steam: as
+much more of it as a solid booster's smoke for the jet that strikes the water, as white as steam, lasting a few seconds in
+dry air and twenty in damp (the weather's, through Volumetric Explosions). Less as the rocket climbs, none once it is
+seventy metres up. A setting, "The pad's water deluge".
+
+## Water in the air (since 0.3.0)
+
+Every fuel burns partly to water (hydrogen to nothing else), let out as vapour hotter than boiling. Mixing into dry air it
+stays vapour and is not seen; mixing into air near saturation, the mix passes through saturation on its way down to the
+air's warmth and the water condenses into a white cloud that lasts as long as the air keeps it from drying: the white trail
+a hydrogen engine leaves on a humid morning and not on a dry one. From about four fifths humidity (as the weather mod says;
+without one, nothing), by the share of the exhaust that is water, the trail is thicker, whiter and longer-lived; above the
+cold air higher up its ice takes over (see the trail high up).
+
+## At dusk (since 0.3.0, in Volumetric Explosions 0.8.0)
+
+Smoke high up sees the sun long after the ground under it is in the planet's shadow: from h above a world of radius R the
+horizon lies acos(R / (R + h)) below level, 7.4 degrees from 5 km up on Kerbin and 17.8 from 30 km. So at dusk a rocket's
+trail is lit by a sun that has set for everyone below it, the higher the longer, against a darkening sky, and the
+planet's shadow climbs it as the sun goes on down (the "twilight phenomenon" of launches seen after sunset). Each patch of
+the trail's air is lit by the sun over its own horizon, as red as the sun on the horizon is where the light only just
+clears it: gold low down, whiter higher up. Taken as each patch's own sun height, as it was, all of a trail went dark with
+the ground. Seen in a climb from the pad with the sun under the pad's horizon: the trail lit from some 3 km up, over
+ground already dark.
+
 ## A trail kilometres long
 
 The smoke is laid along the way the nozzle went since the last frame, a puff for every so much of the
@@ -86,6 +118,37 @@ matters, near the rocket:
 
 The air holds nine patches at once, explosions' among them. When a trail needs one more, its far end is
 let thin away over a couple of seconds.
+
+**Bent by the wind at each height** (since 0.3.0, in Volumetric Explosions 0.8.0). Aloft the wind turns and strengthens with
+height, towards the jet stream and sharply through thin layers of shear, and a launch's trail is kinked and twisted by it
+within minutes: the corkscrews and zigzags in every film taken after a launch. A patch with no ground under it (a trail's,
+high up) now takes the weather's wind at each height in it, asked every five seconds at every 250 m from 2.5 km under its
+middle to 2.5 km over it, and not its middle's wind for all of it. Given one wind each, the patches a trail is laid in (two
+kilometres of it each, at speed) had drifted apart as blocks, and the trail broke at their joins. The winds are Natural
+Weather's where it is installed; without it, the explosions mod's own likely profile.
+
+**A faint line from far off** (since 0.3.0, in Volumetric Explosions 0.8.0). Each ray through a pixel meets the smoke or misses
+it, so a trail thinner than a pixel, crossing the pixels at a slant, broke up from twenty kilometres off and from further was
+not drawn at all. A real one is a faint line, as a camera shows it. So smoke too thin to cover a pixel and a half from where
+the camera is, is laid on the grid that wide and as much fainter (its depth through the middle cut by as much as its width
+grew, so that what the line hides across its width is kept), worked out afresh at every grid from how far each puff is.
+Seen at dusk from some 20 km: the line wider and whole along each patch. Still wrong there: gaps at the joins between
+patches, two kilometres apart at speed, where one patch's trail hands over to the next. Since then (Volumetric Explosions
+0.8.0) a trail's next patch takes up its laying where the last one's left off, not a quarter of a second ahead of the
+nozzle, so that no stretch of the way goes unlaid between them. Filmed at midday from 2.5 km off at 20 and 26 km up, the
+trail was a whole line both ways (the old and the new); filmed again at dusk on 2026-10-20 with the new (the same views as on
+the 18th, from the side at 18, 22 and 26 km, and frames from 6 km off), the newest part of the trail, a row of dashes on the
+18th, was a whole line in every picture: the gaps at the joins were what the dusk showed; and
+from 30 km off, the column left by an engine cut at 45 km was still not to be seen at all (the far line not wide enough
+there, or not drawn so far off: to be looked into).
+
+**No bare stretches after a long frame** (since 0.3.0, in Volumetric Explosions 0.8.0). A fast rocket's trail was drawn "as
+separate lengths" (seen paused above 31 km, 2026-10-17). Counted puff by puff along the trail, 50 m at a time: some 60 puffs
+in every 50 m but one, which held none, and the picture's gap was there. The patch that lays a trail took any frame in which
+the nozzle moved more than 80 m for the craft being put somewhere else, and began the trail again ahead of it, leaving the
+stretch between bare: a rocket at 860 m/s does that in a tenth of a second (a film made a tenth of a second a frame, a
+stall), one near orbital speed in a frame at 25 frames a second. Now it is a jump only when the nozzle has gone further than
+its own speed takes it in that frame, three times over and twenty metres more, or not the way it is going.
 
 ## The light
 

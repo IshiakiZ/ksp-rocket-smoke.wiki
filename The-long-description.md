@@ -71,7 +71,10 @@ In the Keystone window (the keystone button on the game's toolbar, or Option-K o
   for smoke, and the two are made to be used together.
 * At night it is lit by the flame and, since Volumetric Explosions 0.5.0, by the lamps round about (the
   floodlights, the pad's own lights, buildings' lamps).
-* It cost next to nothing where it was measured: a Kerbal X (seven engines) left the pad at 39 frames a
+* What it costs grows with the resolution and with how much of the screen the smoke fills, since every pixel it covers
+  is traced through the cloud: at 1440p, or with the camera inside the cloud, it costs far more than below
+  ([a player's measurements](https://github.com/IshiakiZ/ksp-rocket-smoke/issues/1)). Where it was first measured: a
+  Kerbal X (seven engines) left the pad at 39 frames a
   second without it and at 38 with it, and climbed at 45 and at 43; with Engine Flames as well, 39 and 46
   (one flight each way, on an Apple M5 Pro at 1280 by 720, with Scatterer, EVE, TUFX, Waterfall and
   Natural Light). A solid booster's smoke is several times a liquid engine's, and was not measured.
