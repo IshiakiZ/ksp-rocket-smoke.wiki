@@ -51,14 +51,24 @@ into `GameData` beside them.
 
 ## Settings
 
-In the Keystone window (the keystone button on the game's toolbar, or Option-K on a Mac, Alt-K elsewhere).
+In the Keystone window (the keystone button on the game's toolbar, or Option-K on a Mac, Alt-K elsewhere). With Keystone
+0.11.0 the page has a Simple view (the settings most worth knowing) and an Advanced one (every setting): the fine details
+marked *Advanced* are in the Advanced view only, and with an older Keystone on the page with the rest. Each as installed
+is the smoke as it was before them.
 
 | Setting | Installed as | |
 | --- | --- | --- |
 | Rocket smoke | on | off: the smoke the game draws |
 | How much | 1 | |
+| From solid boosters *Advanced* | 1 | how much smoke a solid booster makes (thick, white, and it stays), 0 (none) to 3 |
+| From liquid engines *Advanced* | 1 | how much every other rocket engine makes (kerosene's thin grey-brown, hydrogen's little white steam, the brown haze of fuels that keep), 0 (none) to 3 |
+| Cloud in damp air *Advanced* | 1 | how much more of a white cloud the exhaust is where the air is nearly saturated (the weather mod's, through Volumetric Explosions), for the water in it, 0 (none) to 3 |
 | How long it hangs | 1 | |
 | Hide the game's own smoke | on | off: both are drawn |
+| Jets' trails | on | high up, where the air is cold enough, a jet's white trail of ice |
+| How thick jets' trails are *Advanced* | 1 | 0 (none) to 3 |
+| The pad's water deluge | on | the water poured under a rocket lifting off, boiled away by its flame into white billows |
+| How much steam off the pad's water *Advanced* | 1 | 0 (the water left out) to 3 |
 
 ## Good to know
 
