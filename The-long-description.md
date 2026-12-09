@@ -6,10 +6,10 @@ does at length, what is good to know, and what was tried on each system. Nothing
 A rocket's smoke as a true volume: it rolls out over the pad at lift-off, climbs after the rocket in a
 column, hangs and drifts in the wind, and is lit by the sun and by the flame.
 
-![Smoke coming out of the two ends of the launch pad's trench at lift-off, the column behind a climbing rocket, the trail from afar, and a launch at night](img/rocket-smoke.jpg)
+![The shuttle climbing out of its own cloud at lift-off, its exhaust boiling into billows from close by, the cloud towering over the pad seconds on, and a launch at night lit by the flame](img/rocket-smoke.jpg)
 
-*The second and fourth pictures are with [Engine Flames](https://github.com/IshiakiZ/ksp-engine-flames) installed as well, which
-this smoke is made to go with; the other two have the game's own flames.*
+*All four pictures are with [Engine Flames](https://github.com/IshiakiZ/ksp-engine-flames) installed as well, which this smoke is
+made to go with.*
 
 For Kerbal Space Program 1.12.x. Needs [Volumetric Explosions](https://github.com/IshiakiZ/ksp-volumetric-explosions) 0.13.0 or
 later, whose smoke this is, and [Keystone](https://github.com/IshiakiZ/ksp-keystone) 0.11 or later. Each is a separate download, and this mod does not load without both:
@@ -46,9 +46,9 @@ volume at all, this mod says so in its settings and leaves the game's smoke as i
 
 ![The same launch with the game's own smoke and with Rocket Smoke](img/rocket-smoke-beside.jpg)
 
-*Each pair is one rocket at one moment of its flight, each picture taken in a scene loaded afresh, with the
-camera's exposure held still. "Before" is the game's own smoke and its dust on the ground; the flames in
-both are the game's and the Waterfall mod's.*
+*The same shuttle launch from the same place: above with the game's own smoke (Rocket Smoke off), below with
+Rocket Smoke, 12 and 24 seconds after its main engines light. The flames in all four are
+[Engine Flames](https://github.com/IshiakiZ/ksp-engine-flames).*
 
 ## Install
 
