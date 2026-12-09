@@ -3,7 +3,7 @@
 `./build.sh` builds the mod and installs it into the game; `./build.sh check` only compiles; `./build.sh dist`
 builds into `GameData/` here without touching the game. It needs the .NET SDK, a copy of the game (`KSP_DIR=/path`
 if it is not where Steam puts it), `Keystone.dll` from [Keystone](https://github.com/IshiakiZ/ksp-keystone) and
-`VolumetricExplosions.dll` from [Volumetric Explosions](https://github.com/IshiakiZ/ksp-volumetric-explosions):
+`VolumetricExplosions.dll` (0.13 or later) from [Volumetric Explosions](https://github.com/IshiakiZ/ksp-volumetric-explosions):
 the copies installed in the game, or built copies of those repositories beside this one.
 
 The mod itself is one file, `src/RocketSmoke/Smoke.cs`. Everything the smoke does once it is in the air is
